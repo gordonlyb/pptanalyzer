@@ -1,0 +1,36 @@
+# =============================================================================
+# Python version: 3.11.14
+# Install order:
+#   1. sudo apt install -y libatlas-base-dev libhdf5-dev libopenblas-dev
+#                          portaudio19-dev libsndfile1
+#   2. pip install --upgrade pip setuptools wheel
+#   3. pip install "numpy<2.0.0"    # must be before everything else
+#   4. pip install -r requirements.txt
+
+
+# Inside your project directory
+# wget https://alphacephei.com/vosk/models/vosk-model-small-en-us-0.15.zip
+# unzip vosk-model-small-en-us-0.15.zip
+# =============================================================================
+
+# --- Audio ---
+sounddevice
+vosk
+librosa
+
+# --- Computer Vision ---
+numpy<2.0.0
+opencv-python
+
+# --- Facial Expression: DeepFace (accurate, slower) ---
+deepface
+tf-keras
+
+# --- Facial Expression: FER (lightweight alternative) ---
+fer
+
+# --- PyTorch (pin together — must match on ARM64) ---
+torch==2.2.2
+torchvision==0.17.2
+
+

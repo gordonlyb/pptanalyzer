@@ -1,0 +1,73 @@
+# Operating System Files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+desktop.ini
+
+# IDE and Editor Files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.project
+.classpath
+.settings/
+*.sublime-project
+*.sublime-workspace
+
+# Dependency Directories
+node_modules/
+bower_components/
+vendor/
+venv/
+env/
+.env/
+
+# Build Outputs
+dist/
+build/
+out/
+target/
+*.o
+*.exe
+*.dll
+*.so
+*.dylib
+
+# Logs
+*.log
+logs/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Environment Variables
+.env
+.env.local
+.env.*.local
+
+# Package Manager Files
+package-lock.json
+yarn.lock
+Pipfile.lock
+composer.lock
+
+# Cache and Temporary Files
+.cache/
+*.tmp
+*.temp
+.pytest_cache/
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Coverage Reports
+coverage/
+*.coverage
+.nyc_output/
+htmlcov/
